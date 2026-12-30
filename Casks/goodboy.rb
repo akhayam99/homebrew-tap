@@ -1,8 +1,8 @@
 # Template for the Homebrew cask. The release workflow renders version + sha256
 # and pushes the result to akhayam99/homebrew-tap (Casks/goodboy.rb).
 cask "goodboy" do
-  version "0.74.0"
-  sha256 "d02b53a59989dc11448db5df47929541e583f67a82c9e72b8446d63c453c071e"
+  version "0.74.1"
+  sha256 "586cfac9d0e40497efa21c57c3bbf8568b02053e796a2f4ae68e086de044eff1"
 
   url "https://github.com/akhayam99/goodboy/releases/download/v#{version}/Goodboy_#{version}_universal.dmg"
   name "Goodboy"
